@@ -1,0 +1,1021 @@
+/* PROFESSIONAL & CLEAN CSS - CÂN BẰNG VÀ HÀI HÒA - ĐÃ TỐI ƯU BỐ CỤC */
+
+:root {
+    --primary: #0d6efd; /* Xanh dương chủ đạo */
+    --secondary: #6c757d; /* Xám thứ cấp */
+    --success: #28a745; /* Xanh lá cây thành công */
+    --danger: #dc3545; /* Đỏ nguy hiểm */
+    --info: #17a2b8; /* Xanh lơ thông tin */
+    --warning: #ffc107; /* Vàng cảnh báo */
+    --light: #f8f9fa; /* Xám nhạt */
+    --dark: #212529; /* Đen đậm */
+    --text-color: var(--dark);
+    --border-color: #dee2e6;
+    --background-light: var(--light);
+    --background-white: #ffffff;
+    --border-radius: 0.25rem;
+    --box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    --transition: all 0.3s ease-in-out;
+    --sidebar-width: 280px;
+    --sidebar-collapsed-width: 70px;
+}
+
+/* Base */
+body {
+    font-family: 'Inter', 'Segoe UI', 'Roboto', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-light);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Content */
+.content {
+    flex-grow: 1;
+    margin-right: 0;
+    background-color: var(--background-white);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Đảm bảo content chiếm toàn bộ chiều ngang */
+}
+
+/* Footer */
+.container-fluid.pt-4.px-4 {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--secondary);
+    background-color: var(--background-light);
+}
+
+/* Utility Classes */
+.bg-light { background-color: var(--background-light); }
+.bg-white { background-color: var(--background-white); }
+.rounded-top { border-top-left-radius: var(--border-radius); border-top-right-radius: var(--border-radius); }
+.text-center { text-align: center; }
+.text-sm-start { text-align: left; }
+.text-sm-end { text-align: right; }
+
+/* Spinner */
+#spinner {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 99999;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    background-color: rgba(0, 0, 0, 0.5);
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-out, visibility 0s linear 0.5s;
+}
+#spinner.show {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease-out, visibility 0s linear 0s;
+}
+
+/* Back to Top */
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 99;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: var(--background-white);
+    text-align: center;
+    line-height: 45px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: var(--transition);
+    display: none;
+}
+.back-to-top:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+/* Buttons */
+button, .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    background-color: transparent;
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+button:hover, .btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btn-primary { color: var(--background-white); background-color: var(--primary); }
+.btn-secondary { color: var(--background-white); background-color: var(--secondary); }
+.btn-success { color: var(--background-white); background-color: var(--success); }
+.btn-danger { color: var(--background-white); background-color: var(--danger); }
+.btn-info { color: var(--background-white); background-color: var(--info); }
+.btn-warning { color: var(--dark); background-color: var(--warning); }
+.btn-light { color: var(--dark); background-color: var(--light); }
+.btn-dark { color: var(--background-white); background-color: var(--dark); }
+
+.btn-square, .btn-sm-square, .btn-lg-square {
+    padding: 0;
+    border-radius: 50%;
+}
+.btn-square { width: 42px; height: 42px; font-size: 1rem; }
+.btn-sm-square { width: 36px; height: 36px; font-size: 0.9rem; }
+.btn-lg-square { width: 52px; height: 52px; font-size: 1.1rem; }
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 999;
+    width: var(--sidebar-width);
+    height: 100vh;
+    overflow-y: auto;
+    background-color: var(--background-light);
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.08);
+    transition: var(--transition);
+}
+
+.sidebar.collapsed {
+    width: var(--sidebar-collapsed-width);
+}
+
+.sidebar.collapsed .navbar-brand span,
+.sidebar.collapsed .nav-link span {
+    display: none; /* Ẩn text khi thu gọn */
+}
+
+.sidebar.collapsed .nav-link i {
+    margin-right: 0; /* Loại bỏ margin icon khi thu gọn */
+}
+
+/* Navbar in Sidebar */
+.sidebar .navbar {
+    padding: 1.2rem 0;
+}
+.sidebar .navbar .navbar-brand {
+    display: block;
+    padding: 0 25px;
+    margin-bottom: 1.5rem;
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--primary);
+    text-align: left;
+}
+.sidebar.collapsed .navbar .navbar-brand {
+    text-align: center;
+    padding: 0 15px;
+}
+.sidebar.collapsed .navbar .navbar-brand i {
+    font-size: 2rem;
+}
+.sidebar.collapsed .navbar .navbar-brand span {
+    display: none;
+}
+
+.sidebar .navbar .navbar-nav {
+    padding: 0 15px;
+}
+.sidebar .navbar .navbar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--dark);
+    border-left: 3px solid transparent;
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    outline: none;
+    transition: padding 0.3s ease;
+}
+.sidebar.collapsed .navbar .navbar-nav .nav-link {
+    padding: 10px 15px;
+    justify-content: center;
+}
+
+.sidebar .navbar .navbar-nav .nav-link:hover,
+.sidebar .navbar .navbar-nav .nav-link.active {
+    color: var(--primary);
+    background-color: var(--background-white);
+    border-left-color: var(--primary);
+}
+.sidebar .navbar .navbar-nav .nav-link i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    margin-right: 12px;
+    font-size: 1.1rem;
+    border-radius: 50%;
+    background-color: var(--background-white);
+    transition: margin-right 0.3s ease;
+}
+.sidebar.collapsed .navbar .navbar-nav .nav-link i {
+    margin-right: 0;
+}
+
+.sidebar .navbar .navbar-nav .nav-link:hover i,
+.sidebar .navbar .navbar-nav .nav-link.active i {
+    background-color: var(--light);
+}
+
+/* Dropdown arrow icon */
+.sidebar .navbar .dropdown-toggle::after,
+.content .navbar .dropdown-toggle::after {
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    content: "\f107";
+    margin-left: auto;
+    border: none;
+    transition: 0.5s;
+}
+.sidebar.collapsed .navbar .dropdown-toggle::after {
+    margin-left: 0;
+}
+
+.sidebar .navbar .dropdown-toggle[aria-expanded=true]::after,
+.content .navbar .dropdown-toggle[aria-expanded=true]::after {
+    transform: rotate(-180deg);
+}
+
+.sidebar .navbar .dropdown-item {
+    padding-left: 40px;
+    margin-bottom: 3px;
+    font-size: 0.95rem;
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+}
+.sidebar.collapsed .navbar .dropdown-item {
+    padding-left: 15px;
+    text-align: center;
+}
+
+.sidebar .navbar .dropdown-item:hover {
+    color: var(--primary);
+    background-color: var(--background-light);
+}
+
+/* Navbar inside .content */
+.content .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 1.2rem 30px;
+    border-radius: var(--border-radius);
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+.content .navbar .navbar-nav {
+    display: flex;
+    align-items: center;
+}
+.content .navbar .navbar-nav .nav-link {
+    position: relative;
+    margin-left: 20px;
+    padding: 12px 0;
+    font-size: 1rem;
+    color: var(--dark);
+    outline: none;
+}
+.content .navbar .navbar-nav .nav-link:hover,
+.content .navbar .navbar-nav .nav-link.active {
+    color: var(--primary);
+}
+.content .navbar .navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--primary);
+    transition: width 0.3s ease-in-out;
+}
+.content .navbar .navbar-nav .nav-link:hover::after,
+.content .navbar .navbar-nav .nav-link.active::after {
+    width: 100%;
+}
+.content .navbar .sidebar-toggler,
+.content .navbar .navbar-nav .nav-link i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    background-color: var(--background-light);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.content .navbar .sidebar-toggler:hover,
+.content .navbar .navbar-nav .nav-link i:hover {
+    background-color: var(--light);
+}
+
+@media (max-width: 575.98px) {
+    .content .navbar .navbar-nav .nav-link {
+        margin-left: 15px;
+    }
+    .content .navbar {
+        padding: 1rem 20px;
+    }
+}
+
+/* Responsive sidebar & content */
+@media (min-width: 992px) {
+    .sidebar.open { margin-left: calc(-1 * var(--sidebar-width)); }
+    .content { width: 100%; margin-left: 0; } /* Nội dung chiếm toàn bộ chiều ngang */
+    .content.open { width: 100%; margin-left: 0; } /* Không cần thay đổi ở trạng thái open */
+    .content.open { margin-left: 0; }
+}
+@media (max-width: 991.98px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 999;
+        width: 250px;
+        height: 100vh;
+        margin-left: -250px;
+        overflow-y: auto;
+        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    }
+    .sidebar.open { margin-left: 0; }
+    .content { width: 100%; margin-left: 0; } /* Nội dung chiếm toàn bộ chiều ngang */
+    .content .navbar {
+        flex-direction: row-reverse;
+    }
+    .content .navbar .navbar-nav {
+        margin-left: auto;
+    }
+}
+@media (max-width: 768px) {
+    .content #add-import-section {
+        flex-direction: column; /* Thay đổi thành cột trên màn hình nhỏ */
+        gap: 20px;
+    }
+    .content #add, .content #import {
+        flex: 0 1 auto; /* Không còn chia đều không gian */
+    }
+    .content #add-teacher-form {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .content {
+        padding: 20px;
+        margin-left: 0; /* Nội dung chiếm toàn bộ chiều ngang */
+    }
+    .sidebar {
+        position: static;
+        width: 100%; /* Chiếm toàn bộ chiều ngang */
+        height: auto;
+        margin-left: 0;
+        overflow-y: visible;
+        box-shadow: none;
+    }
+    .sidebar.open {
+        margin-left: 0;
+    }
+    .content .navbar {
+        margin-bottom: 15px;
+    }
+    .content .navbar .sidebar-toggler {
+        display: block; /* Hiển thị lại trên màn hình nhỏ nếu cần toggle sidebar */
+    }
+}
+
+/* Table */
+.table-responsive {
+    margin-bottom: 25px;
+    overflow-x: auto;
+}
+.table {
+    width: 100%;
+    margin-bottom: 0;
+    color: var(--text-color);
+    background-color: var(--background-white);
+    border-collapse: collapse;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+.table th,
+.table td {
+    padding: 1rem 0.9rem;
+    font-size: 1rem;
+    vertical-align: middle;
+    text-align: left;
+    border-top: 1px solid var(--border-color);
+}
+.table thead th {
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    vertical-align: bottom;
+    background-color: var(--background-light);
+    border-bottom: 2px solid var(--border-color);
+}
+.table tbody tr:nth-of-type(odd) {
+    background-color: #f9f9f9;
+}
+.table tbody tr:hover {
+    background-color: #e9ecef;
+    transition: background-color 0.3s ease;
+}
+.table tbody td img {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.edit-button,
+.delete-button {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--background-white);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+.edit-button {
+    background-color: var(--primary);
+}
+.edit-button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+.delete-button {
+    background-color: var(--danger);
+}
+.delete-button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Toolbar */
+.toolbar,
+.content #list .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 1.2rem;
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+.toolbar input[type="text"],
+.content #list .toolbar input[type="text"] {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    flex-grow: 1;
+}
+.toolbar button,
+.content #list .toolbar button {
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--background-white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+.toolbar button:hover,
+.content #list .toolbar button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Add Course Form */
+#add-course-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 20px;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+#add-course-form input,
+#add-course-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+}
+#add-course-form button {
+    grid-column: 1 / 3;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--background-white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+#add-course-form button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+@media (max-width: 576px) {
+    #add-course-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Page Styling */
+.page {
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: var(--background-white);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+.page h2 {
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    font-size: 1.75rem;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* Specific styling for add and import sections */
+.content #add-import-section {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.content #add,
+.content #import {
+    flex: 1;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+.content #add h2,
+.content #import h2 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Style for the "Add Teacher" form */
+.content #add-teacher-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+.content #add-teacher-form input[type="text"],
+.content #add-teacher-form input[type="email"],
+.content #add-teacher-form input[type="tel"],
+.content #add-teacher-form input[type="date"],
+.content #add-teacher-form input[type="number"],
+.content #add-teacher-form select,
+.content #add-teacher-form textarea {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+}
+.content #add-teacher-form textarea {
+    grid-column: 1 / -1;
+    min-height: 120px;
+}
+.content #add-teacher-form button[type="submit"] {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: white;
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+.content #add-teacher-form button[type="submit"]:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Style for the "Import Data" section */
+.content #import-file {
+    margin-bottom: 20px;
+}
+.content #import-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: white;
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+.content #import-button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Style for the "Teacher List" section */
+.content #list h2 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+.content .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 1.2rem;
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+.content .toolbar input[type="text"] {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    flex-grow: 1;
+}
+.content .toolbar button {
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--background-white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+.content .toolbar button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* CSS tùy chỉnh cho trang quản lý sinh viên - ĐÃ CÂN BẰNG - MÀU XANH DƯƠNG LÀ CHỦ ĐẠO */
+
+/* Стиль cho phần tiêu đề "Thêm Sinh Viên" và "Nhập Dữ Liệu" */
+.content #add-import-section h2 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    font-size: 2rem;
+    color: var(--primary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Стиль cho các trang "add" và "import" ẩn ban đầu */
+.content #add-import-section .page {
+    display: none;
+    margin-bottom: 25px;
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: var(--background-white);
+}
+
+/* Стиль cho trang "list" hiển thị ban đầu */
+.content #add-import-section #list.active {
+    display: block;
+}
+
+/* Стиль cho form thêm sinh viên */
+#add-student-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+#add-student-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--secondary);
+}
+#add-student-form input[type="text"],
+#add-student-form input[type="email"],
+#add-student-form input[type="tel"],
+#add-student-form select,
+#add-student-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+}
+#add-student-form textarea {
+    grid-column: 1 / -1;
+    min-height: 120px;
+}
+#add-student-form button[type="submit"] {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--background-white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+#add-student-form button[type="submit"]:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Стиль cho phần "Nhập Dữ Liệu" */
+#import {
+    padding: 25px;
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+#import h2 {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+#import input[type="file"] {
+    padding: 0.8rem;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-sizing: border-box;
+}
+#import button#import-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--background-white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+#import button#import-button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Стиль cho toolbar tìm kiếm và sắp xếp */
+.content #list .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 1.2rem;
+    border-radius: 10px;
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+}
+.content #list .toolbar input[type="text"] {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    flex-grow: 1;
+}
+.content #list .toolbar button {
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--background-white);
+    background-color: var(--primary);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+.content #list .toolbar button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Стиль cho bảng danh sách sinh viên */
+#student-table {
+    width: 100%;
+    margin-bottom: 25px;
+    border-collapse: collapse;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+}
+#student-table th,
+#student-table td {
+    padding: 1.1rem 0.9rem;
+    font-size: 1rem;
+    text-align: left;
+    border: 1px solid var(--border-color);
+}
+#student-table th {
+    padding-top: 1.3rem;
+    padding-bottom: 1.3rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: var(--background-light);
+}
+#student-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+#student-table tbody tr:hover {
+    background-color: #e9ecef;
+    transition: background-color 0.3s ease;
+}
+
+/* Стиль cho các nút hành động trong bảng */
+#student-table .action-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+#student-table .edit-button,
+#student-table .delete-button {
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--background-white);
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+    transition: var(--transition);
+}
+#student-table .edit-button {
+    background-color: var(--primary);
+}
+#student-table .edit-button:hover {
+    background-color: #0056b3;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+#student-table .delete-button {
+    background-color: var(--danger);
+}
+#student-table .delete-button:hover {
+    background-color: #c82333;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: var(--secondary);
+}
+
+.breadcrumbs a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumbs span {
+    margin: 0 5px;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.pagination .page-link {
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    margin: 0 5px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    color: var(--text-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.pagination .page-link:hover {
+    background-color: var(--primary);
+    color: var(--background-white);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary);
+    color: var(--background-white);
+    border-color: var(--primary);
+}
+
+.pagination .disabled .page-link {
+    color: var(--secondary);
+    pointer-events: none;
+    cursor: not-allowed;
+    background-color: var(--background-light);
+}
+
+/* Dashboard Grid (ví dụ) */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.dashboard-item {
+    background-color: var(--background-white);
+    box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+    padding: 20px;
+}
+
+/* Collapsed Sidebar Styling */
+@media (min-width: 992px) {
+    .content {
+        margin-left: var(--sidebar-width);
+    }
+
+    .content.collapsed {
+        margin-left: var(--sidebar-collapsed-width);
+    }
+}

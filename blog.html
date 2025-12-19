@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog kinh tế - Chia sẻ kiến thức và xu hướng mới nhất">
+    <meta name="keywords" content="blog kinh tế, tin tức kinh tế, phân tích thị trường">
+    <title>Blog Kinh Tế</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- CSS nhúng -->
+    <style>
+    :root {
+        --primary-color: #2c3e50; /* Màu chính */
+        --secondary-color: #3498db; /* Màu phụ */
+        --accent-color: #e74c3c; /* Màu nhấn */
+        --text-color: #2c3e50; /* Màu chữ */
+        --light-bg: #ecf0f1; /* Màu nền sáng */
+    }
+
+    body {
+        font-family: 'Roboto', sans-serif; /* Font chữ */
+        color: var(--text-color); /* Màu chữ */
+        line-height: 1.6; /* Chiều cao dòng */
+        background-image: url('https://haycafe.vn/wp-content/uploads/2022/05/Background-may-trang.webp'); /* Ảnh nền */
+        background-size: cover; /* Kích thước ảnh nền */
+        width: 100%;
+        height: auto;
+        image-rendering: crisp-edges;
+        object-fit: contain;
+        max-width: 100%;
+        max-height: 100%;
+        
+
+    }
+    /* Kiểu dáng cho Header */
+    .navbar {
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Đổ bóng cho navbar */
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem; /* Kích thước font chữ */
+        font-weight: bold; /* Độ đậm font chữ */
+    }
+
+    /* Thẻ blog */
+    .blog-card {
+        border: none; /* Không viền */
+        border-radius: 10px; /* Bo tròn góc */
+        box-shadow: 0 2px 15px rgba(0,0,0,0.1); /* Đổ bóng */
+        margin-bottom: 30px; /* Khoảng cách dưới */
+        transition: transform 0.3s ease; /* Hiệu ứng chuyển đổi */
+    }
+
+    .blog-card:hover {
+        transform: translateY(-5px); /* Dịch chuyển lên trên khi hover */
+    }
+
+    .blog-card img {
+        border-radius: 10px 10px 0 0; /* Bo tròn góc trên */
+        height: 250px; /* Chiều cao ảnh */
+        object-fit: cover; /* Cách ảnh hiển thị */
+    }
+
+    .blog-card {
+        border: none; /* Không viền */
+        border-radius: 10px; /* Bo tròn góc */
+        box-shadow: 0 2px 15px rgba(0,0,0,0.1); /* Đổ bóng */
+        margin-bottom: 30px; /* Khoảng cách dưới */
+        transition: transform 0.3s ease; /* Hiệu ứng chuyển đổi */
+
+    }
+
+    .blog-card:hover {
+        transform: translateY(-5px); /* Dịch chuyển lên trên khi hover */
+    }
+
+    .blog-card img {
+        border-radius: 10px 10px 0 0; /* Bo tròn góc trên */
+        height: 270px; /* Chiều cao ảnh */
+        object-fit: cover; /* Cách ảnh hiển thị */
+
+    }
+
+    /* Sidebar */
+    .sidebar-card {
+        border: none; /* Không viền */
+        border-radius: 10px; /* Bo tròn góc */
+        box-shadow: 0 2px 15px rgba(0,0,0,0.1); /* Đổ bóng */
+        margin-bottom: 70px; /* Khoảng cách dưới */
+    }
+
+    /* Footer */
+    footer {
+        background-color: var(--primary-color); /* Màu nền */
+        color: white; /* Màu chữ */
+        padding: 40px 0; /* Khoảng cách trên dưới */
+        position:fixed;
+        bottom:0;
+        width:100%;
+        height: 20%;
+    }
+
+    footer a {
+        color: white; /* Màu chữ liên kết */
+        text-decoration: none; /* Không gạch chân */
+    }
+
+    footer a:hover {
+        color: var(--secondary-color); /* Màu chữ khi hover */
+    }
+
+    /* Hiệu ứng */
+    .fade-in {
+        opacity: 0; /* Độ mờ ban đầu */
+        animation: fadeIn 1s ease-in forwards; /* Hiệu ứng fade-in */
+    }
+    main {
+        margin-bottom: 100px; /* Khoảng cách dưới */
+    }
+
+    .hero {
+        background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.9)),
+                    url('https://images.pexels.com/photos/262508/pexels-photo-262508.jpeg?auto=compress&cs=tinysrgb&w=600'); /* Ảnh nền và gradient */
+        background-size: cover; /* Kích thước ảnh nền */
+        background-position: center; /* Vị trí ảnh nền */
+        color: white; /* Màu chữ */
+        padding: 100px 0; /* Khoảng cách trên dưới */
+        margin-bottom: 40px; /* Khoảng cách dưới */
+    }
+
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); } /* Bắt đầu từ mờ và dịch chuyển xuống */
+        to { opacity: 1; transform: translateY(0); } /* Kết thúc với rõ ràng và vị trí ban đầu */
+    }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap"></i> EduTHTA
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home"></i> Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="courses.html"><i class="fas fa-book"></i> Khóa học</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="blog.html"><i class="fas fa-newspaper"></i> Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope"></i> Liên hệ</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i> Giỏ hàng
+                            <span class="badge bg-danger cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dangnhap.html"><i class="fas fa-sign-in-alt"></i> Đăng nhập</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main
+    <div class="container py-5">
+        <h1 class="text-center mb-5">Blog Kinh Tế</h1>
+
+        <div class="row">
+            <div class="col-md-8">
+                <div class="blog-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" 
+                         class="card-img-top" 
+                         alt="Kinh tế số">
+                    <div class="card-body">
+                        <h2 class="card-title">Xu hướng kinh tế số trong thời đại 4.0</h2>
+                        <p class="card-text">Khám phá những xu hướng mới nhất trong nền kinh tế số và cách doanh nghiệp có thể thích ứng...</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="text-muted">
+                                <i class="fas fa-calendar"></i> 01/01/2024
+                                <i class="fas fa-user ms-3"></i> lương Hồng Thái
+                            </div>
+                            <a href="https://tapchitaichinh.vn/xu-huong-phat-trien-kinh-te-so-tren-the-gioi-va-ham-y-cho-viet-nam.html" class="btn btn-primary">Đọc tiếp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blog-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80" 
+                         class="card-img-top" 
+                         alt="Đầu tư">
+                    <div class="card-body">
+                        <h2 class="card-title">Chiến lược maketing 2024</h2>
+                        <p class="card-text">Phân tích các cơ hội đầu tư và chiến lược hiệu quả trong bối cảnh kinh tế hiện nay...</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="text-muted">
+                                <i class="fas fa-calendar"></i> 02/01/2024
+                                <i class="fas fa-user ms-3"></i> Nguyễn Danh Huy
+                            </div>
+                            <a href="https://pmax.com.vn/tong-quan-chien-luoc-marketing-cho-thuong-hieu-trong-2024-gom-nhung-gi/" class="btn btn-primary">Đọc tiếp</a>
+                        </div>
+                    </div>
+                </div>
+             <div class="blog-card fade-in">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0oY4QDKE5fEbYPzRYmWZacWEtU6oNTOEuRA&s" 
+                     class="card-img-top" 
+                     alt="Đầu tư">
+                <div class="card-body">
+                    <h2 class="card-title">học online giúp chúng ta những gì?</h2>
+                    <p class="card-text">học hỏi và tìm hiểu thêm được nhiều thứ mơi ở mọi nơi mọi lúc....</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div class="text-muted">
+                            <i class="fas fa-calendar"></i> 03/01/2024
+                            <i class="fas fa-user ms-3"></i>Bùi Quốc An
+                        </div>
+                        <a href="https://quoctekhoiviet.edu.vn/vo-van-loi-ich-cua-viec-hoc-online-ma-ban-nen-biet-de-ap-dung-100-25.html" class="btn btn-primary">Đọc tiếp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="col-md-4">
+                <div class="sidebar-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Tìm kiếm</h5>
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Tìm bài viết...">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Chủ đề chính</h5>
+                        <div class="list-group">
+                            <a href="https://www.pace.edu.vn/tin-kho-tri-thuc/ky-nang-mem-la-gi" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Phát triển cá nhân & kỹ năng mềm
+                            </a>
+                            <a href="https://luatsuanviet.com/khoi-su-kinh-doanh-la-gi-co-khac-voi-khoi-nghiep-khong" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Kinh doanh & khởi nghiệp
+                            </a>
+                            <a href="https://funix.edu.vn/chia-se-kien-thuc/tip-bo-tri-thoi-gian-hop-ly-cho-viec-hoc-truc-tuyen/" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Thời gian và phương pháp học hợp lý
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Nội dung liên quan</h5>
+                        <div class="list-group">
+                            <a href="https://iper.org.vn/giao-duc-va-cac-xu-huong-giao-duc-trong-thoi-dai-ngay-nay/" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                               xu hướng và tin tức về giáo dục online
+                            </a>
+                            <a href="https://www.pace.edu.vn/tin-kho-tri-thuc/ky-nang-chuyen-mon" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                               học tập và phát triển kỹ năng chuyên môn
+                            </a>
+                            <a href="https://www.studyusa.com/vi/a/5386/8-trang-web-hc-tp-trc-tuyn-u-v-nhc-im" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                đánh giá và so sánh các khóa học online
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Các bài viết nổi bật nhất</h5>
+                        <div class="list-group">
+                            <a href="https://edubit.vn/blog/giai-phap-hoc-truc-tuyen-8-meo-hoc-de-thanh-cong" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                hướng dẫn và mẹo vặt giúp người học online thành công
+                            </a>
+                            <a href="https://www.youtube.com/watch?v=w02eBrmArrU" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                cách xây dựng khóa học từ A - Z
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Xu hướng và cơ hội </h5>
+                        <div class="list-group">
+                            <a href="https://xaydungchinhsach.chinhphu.vn/lam-sao-de-bien-mang-xa-hoi-thanh-cong-cu-hoc-tap-hieu-qua-119240610061345709.htm" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                phát triển các nền tảng học tập
+                            </a>
+                            <a href="https://edubit.vn/blog/lam-the-nao-de-ban-gia-tang-doanh-thu-khoa-hoc-online-cua-minh" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                               tăng trưởng khóa học chuyên ngành
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+    </main>
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Về chúng tôi</h5>
+                    <p>Cung cấp các khóa học kinh tế chất lượng cao</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liên kết nhanh</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="courses.html">Khóa học</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liên hệ</h5>
+                    <p>
+                        <i class="fas fa-envelope"></i> Email: contact@educon.vn<br>
+                        <i class="fas fa-phone"></i> SĐT: 0123.456.789
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Embedded JavaScript -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Hiệu ứng fade-in cho các phần tử khi scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+
+        function checkFade() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkFade);
+        checkFade(); // Chạy một lần khi trang load
+    });
+    </script>
+</body>
+</html>

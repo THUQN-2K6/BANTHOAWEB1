@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <title>Cơ sở quản trị khóa học kinh tế online</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <link href="img/favicon.ico" rel="icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl position-relative bg-white d-flex p-0">
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only"> Đang tải...</span>
+            </div>
+        </div>
+        <div class="sidebar pe-4 pb-3">
+            <nav class="navbar bg-light navbar-light">
+                <a href="index.html" class="navbar-brand mx-4 mb-3">
+                    <h3 class="text-primary"><i class="fa fa-hashtag me-2"></i>EduTHTA</h3>
+                </a>
+                <div class="d-flex align-items-center ms-4 mb-4">
+                    <div class="position-relative">
+                        <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                        <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                    </div>
+                    <div class="ms-3">
+                        <h6 class="mb-0">Thu.QN </h6>
+                        <span>Admin</span>
+                    </div>
+                </div>
+                <div class="navbar-nav w-100">
+                    <a href="index.html" class="nav-item nav-link active"><i class="fa fa-tachometer-alt me-2"></i>Tổng quan</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-laptop me-2"></i>Quản lý </a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a href="qltk.html" class="dropdown-item">Quản lý tài khoản </a>
+                            <a href="button.html" class="dropdown-item">Quản lý khóa học</a>
+                            <a href="typography.html" class="dropdown-item">Quản lý giáo viên</a>
+                            <a href="element.html" class="dropdown-item">Quản lý sinh viên </a>
+                        </div>
+                    </div>
+                    <a href="widget.html" class="nav-item nav-link"><i class="fa fa-th me-2"></i>Tiện ích</a>
+                    <a href="form.html" class="nav-item nav-link"><i class="fa fa-keyboard me-2"></i>Hình thức</a>
+                    <a href="table.html" class="nav-item nav-link"><i class="fa fa-table me-2"></i>Nguồn chứng chỉ</a>
+                    <a href="chart.html" class="nav-item nav-link"><i class="fa fa-chart-bar me-2"></i>Biểu đồ</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="far fa-file-alt me-2"></i>Trang</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a href="signin.html" class="dropdown-item">Đăng nhập</a>
+                            <a href="signup.html" class="dropdown-item">Đăng ký</a>
+                            <a href="404.html" class="dropdown-item">404 Lỗi</a>
+                            <a href="blank.html" class="dropdown-item">Trang trống</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="content">
+            <nav class="navbar navbar-expand bg-light navbar-light sticky-top px-4 py-0">
+                <a href="index.html" class="navbar-brand d-flex d-lg-none me-4">
+                    <h2 class="text-primary mb-0"><i class="fa fa-hashtag"></i></h2>
+                </a>
+                <a href="#" class="sidebar-toggler flex-shrink-0">
+                    <i class="fa fa-bars"></i>
+                </a>
+                <form class="d-none d-md-flex ms-4">
+                    <input class="form-control border-0" type="search" placeholder="Tìm kiếm">
+                </form>
+                <div class="navbar-nav align-items-center ms-auto">
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <i class="fa fa-envelope me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex">Tin nhắn</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <div class="d-flex align-items-center">
+                                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                                    <div class="ms-2">
+                                        <h6 class="fw-normal mb-0">LƯƠNG HỒNG THÁI gửi tin nhắn cho bạn</h6>
+                                        <small>15 Phút trước </small>
+                                    </div>
+                                </div>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <div class="d-flex align-items-center">
+                                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                                    <div class="ms-2">
+                                        <h6 class="fw-normal mb-0">BÙI QUỐC AN gửi tin nhắn cho bạn</h6>
+                                        <small>15 Phút trước</small>
+                                    </div>
+                                </div>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <div class="d-flex align-items-center">
+                                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                                    <div class="ms-2">
+                                        <h6 class="fw-normal mb-0">QUÁCH NGỌC THỤ gửi tin nhắn cho bạn</h6>
+                                        <small>15 phút trước</small>
+                                    </div>
+                                </div>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">hiển thị tất cả tin nhắn</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <i class="fa fa-bell me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex">thông báo</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="fw-normal mb-0">Đã cập nhật hồ sơ</h6>
+                                <small>15 phút trước</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="fw-normal mb-0">đã thêm người dùng mới</h6>
+                                <small>15 phút trước</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="fw-normal mb-0">mật khẩu đã thay đổi</h6>
+                                <small>15 phút trước</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">xem tất cả thông báo</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <img class="rounded-circle me-lg-2" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                            <span class="d-none d-lg-inline-flex">QUÁCH NGỌC THỤ</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">hồ sơ của tôi</a>
+                            <a href="#" class="dropdown-item">cài đặt</a>
+                            <a href="signin.html" class="dropdown-item">đăng xuất</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <div class="container-fluid pt-4 px-4">
+                <div class="row g-4">
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">
+                            <i class="fa fa-file-alt fa-3x text-primary"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Tổng số bài kiểm tra</p>
+                                <h6 class="mb-0">50</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">
+                            <i class="fa fa-check-square fa-3x text-primary"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Bài kiểm tra đã hoàn thành</p>
+                                <h6 class="mb-0">45</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">
+                            <i class="fa fa-spinner fa-3x text-primary"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Bài kiểm tra đang diễn ra</p>
+                                <h6 class="mb-0">5</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-xl-3">
+                        <div class="bg-light rounded d-flex align-items-center justify-content-between p-4">
+                            <i class="fa fa-users fa-3x text-primary"></i>
+                            <div class="ms-3">
+                                <p class="mb-2">Tổng số sinh viên</p>
+                                <h6 class="mb-0">300</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid pt-4 px-4">
+                <div class="bg-light text-center rounded p-4">
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <h6 class="mb-0">Các bài kiểm tra gần đây</h6>
+                        <div>
+                            <button type="button" class="btn btn-sm btn-success" onclick="openCreateTestModal()">Thêm bài kiểm tra</button>
+                            <a href="">Hiển Thị Tất Cả</a>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table text-start align-middle table-bordered table-hover mb-0">
+                            <thead>
+                                <tr class="text-dark">
+                                    <th scope="col"><input class="form-check-input" type="checkbox"></th>
+                                    <th scope="col">Ngày tạo</th>
+                                    <th scope="col">Tên bài kiểm tra</th>
+                                    <th scope="col">Khóa học</th>
+                                    <th scope="col">Thời lượng</th>
+                                    <th scope="col">Trạng thái</th>
+                                    <th scope="col">Kết quả</th>
+                                    <th scope="col">Số người đạt</th>
+                                    <th scope="col">Số người chưa đạt</th>
+                                    <th scope="col">Hành động</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input class="form-check-input" type="checkbox"></td>
+                                    <td>15/04/2025</td>
+                                    <td>Bài kiểm tra giữa kỳ Kinh tế vĩ mô</td>
+                                    <td>Kinh tế vĩ mô</td>
+                                    <td>90 phút</td>
+                                    <td>Đã mở</td>
+                                    <td><span class="badge bg-warning">Chưa có</span></td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-primary" href="#" onclick="openEditTestModal(1)">Sửa</a>
+                                        <button class="btn btn-sm btn-danger" onclick="deleteTest(1)">Xóa</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input class="form-check-input" type="checkbox"></td>
+                                    <td>14/04/2025</td>
+                                    <td>Bài tập chương 3 - Nguyên lý kế toán</td>
+                                    <td>Nguyên lý kế toán</td>
+                                    <td>60 phút</td>
+                                    <td>Đã đóng</td>
+                                    <td><span class="badge bg-success">Đạt</span></td>
+                                    <td>25/30</td>
+                                    <td>5/30</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-primary" href="#" onclick="openEditTestModal(2)">Sửa</a>
+                                        <button class="btn btn-sm btn-danger" onclick="deleteTest(2)">Xóa</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input class="form-check-input" type="checkbox"></td>
+                                    <td>10/04/2025</td>
+                                    <td>Kiểm tra nhanh - Marketing căn bản</td>
+                                    <td>Marketing căn bản</td>
+                                    <td>30 phút</td>
+                                    <td>Đã mở</td>
+                                    <td><span class="badge bg-warning">Chưa có</span></td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-primary" href="#" onclick="openEditTestModal(3)">Sửa</a>
+                                        <button class="btn btn-sm btn-danger" onclick="deleteTest(3)">Xóa</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input class="form-check-input" type="checkbox"></td>
+                                    <td>05/04/2025</td>
+                                    <td>Bài kiểm tra cuối kỳ - Tài chính doanh nghiệp</td>
+                                    <td>Tài chính doanh nghiệp</td>
+                                    <td>120 phút</td>
+                                    <td>Đã đóng</td>
+                                    <td><span class="badge bg-success">Đạt</span></td>
+                                    <td>40/45</td>
+                                    <td>5/45</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-primary" href="#" onclick="openEditTestModal(4)">Sửa</a>
+                                        <button class="btn btn-sm btn-danger" onclick="deleteTest(4)">Xóa</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><input class="form-check-input" type="checkbox"></td>
+                                    <td>01/04/2025</td>
+                                    <td>Bài tập nhóm - Kinh tế lượng</td>
+                                    <td>Kinh tế lượng</td>
+                                    <td>Không giới hạn</td>
+                                    <td>Đã mở</td>
+                                    <td><span class="badge bg-warning">Chưa có</span></td>
+                                    <td>-</td>
+                                    <td>-</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-primary" href="#" onclick="openEditTestModal(5)">Sửa</a>
+                                        <button class="btn btn-sm btn-danger" onclick="deleteTest(5)">Xóa</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid pt-4 px-4">
+                <div class="bg-light text-center rounded p-4">
+                    <h6 class="mb-4">Bảng tính điểm cho sinh viên</h6>
+                    <div class="table-responsive">
+                        <table class="table text-start align-middle table-bordered table-hover mb-0">
+                            <thead>
+                                <tr class="text-dark">
+                                    <th scope="col">Tên sinh viên</th>
+                                    <th scope="col">Bài kiểm tra</th>
+                                    <th scope="col">Điểm</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Nguyễn Văn A</td>
+                                    <td>Bài tập chương 3 - Nguyên lý kế toán</td>
+                                    <td>8.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Trần Thị B</td>
+                                    <td>Bài tập chương 3 - Nguyên lý kế toán</td>
+                                    <td>9.0</td>
+                                </tr>
+                                <tr>
+                                    <td>Lê Công C</td>
+                                    <td>Bài tập chương 3 - Nguyên lý kế toán</td>
+                                    <td>7.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Phạm Thị D</td>
+                                    <td>Bài kiểm tra cuối kỳ - Tài chính doanh nghiệp</td>
+                                    <td>9.2</td>
+                                </tr>
+                                <tr>
+                                    <td>Hoàng Văn E</td>
+                                    <td>Bài kiểm tra cuối kỳ - Tài chính doanh nghiệp</td>
+                                    <td>8.8</td>
+                                </tr>
+                                <tr>
+                                    <td>Nguyễn Văn A</td>
+                                    <td>Bài kiểm tra giữa kỳ Kinh tế vĩ mô</td>
+                                    <td>Chưa có</td>
+                                </tr>
+                                <tr>
+                                    <td>Trần Thị B</td>
+                                    <td>Bài kiểm tra giữa kỳ Kinh tế vĩ mô</td>
+                                    <td>Chưa có</td>
+                                </tr>
+                                </tbody>
+                        </table>
+                    </div>
+                    <button type="button" class="btn btn-sm btn-success" onclick="openCreateTestModal()">Tải dữ liệu lên </button>
+                </div>
+            </div>
+
+            <div class="modal fade" id="testModal" tabindex="-1" aria-labelledby="testModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="testModalLabel">Thêm/Sửa bài kiểm tra</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="testForm">
+                                <div class="mb-3">
+                                    <label for="testName" class="form-label">Tên bài kiểm tra</label>
+                                    <input type="text" class="form-control" id="testName">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="course" class="form-label">Khóa học</label>
+                                    <input type="text" class="form-control" id="course">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="duration" class="form-label">Thời lượng</label>
+                                    <input type="text" class="form-control" id="duration">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="status" class="form-label">Trạng thái</label>
+                                    <select class="form-select" id="status">
+                                        <option value="Đã mở">Đã mở</option>
+                                        <option value="Đã đóng">Đã đóng</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="result" class="form-label">Kết quả</label>
+                                    <select class="form-select" id="result">
+                                        <option value="Đạt">Đạt</option>
+                                        <option value="Chưa đạt">Chưa đạt</option>
+                                        <option value="Chưa có">Chưa có</option>
+                                    </select>
+                                </div>
+                                <input type="hidden" id="testId">
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                            <button type="button" class="btn btn-primary" onclick="saveTest()">Lưu</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid pt-4 px-4">
+                <div class="row g-4">
+                    <div class="col-sm-12 col-md-6 col-xl-6">
+                        <div class="bg-light rounded h-100 p-4">
+                            <h6 class="mb-4">Thống kê điểm trung bình<br>
+                            <img src="tc4.jpg" height="650px" width="500px"></h6>
+                            <canvas id="average-grades"></canvas>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6 col-xl-6">
+                        <div class="bg-light rounded h-100 p-4">
+                            <h6 class="mb-4">Phân bố điểm số<br>
+                                <img src="tc3.jpg" height="650px" width="500px"></h6>
+                            <canvas id="grade-distribution"></canvas>
+                        </div>
+                    </div>
+                    <div class="trong"><h6>Sinh viên trong nước</h6></div>
+                    <div class="col-sm-12 col-md-6 col-xl-6">
+                        <div class="bg-light rounded h-100 p-4">
+                            <h6 class="mb-4">Sinh viên có điểm cao nhất</h6>
+                            <ol>
+                                <li>Lớp 2- Nguyễn Văn A- Toán cao cấp- Điểm TB: 9.5</li>
+                                <li>Lớp 3- Trần Thị B- Lập trình web- Điểm TB: 9.2</li>
+                                <li>Lớp 1- Lê Công C- Thiết kế đồ họa- Điểm TB: 9.0</li>
+                                <li>Lớp 2- Hoàng Thị D- Phân tích dữ liệu- Điểm TB: 8.8</li>
+                                <li>Lớp 3- Phạm Văn E- Marketing online- Điểm TB: 8.7</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6 col-xl-6">
+                        <div class="bg-light rounded h-100 p-4">
+                            <h6 class="mb-4">Sinh viên có điểm thấp nhất </h6>
+                            <ol>
+                                <li>Lớp 1- Nguyễn Văn F- Tiếng Anh cơ bản- Điểm TB: 6.0</li>
+                                <li>Lớp 3- Trần Thị G- Nhập môn Tin học- Điểm TB: 5.8</li>
+                                <li>Lớp 2- Lê Công H- Kỹ năng giao tiếp- Điểm TB: 5.5</li>
+                                <li>Lớp 1- Hoàng Thị I- Giải tích- Điểm TB: 5.2</li>
+                                <li>Lớp 3- Phạm Văn K- Vật lý đại cương- Điểm TB: 5.0</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="trong"><h6>Sinh viên nước ngoài </h6></div>
+                    <div class="col-sm-12 col-md-6 col-xl-6">
+                        <div class="bg-light rounded h-100 p-4">
+                            <h6 class="mb-4">Sinh viên nước ngoài có điểm cao nhất</h6>
+                            <ol>
+                                <li>Lớp 1- Kenji Tanaka- Lập trình Java- Điểm TB: 9.5</li>
+                                <li>Lớp 3- Park Bo-young- Thiết kế UX/UI- Điểm TB: 9.2</li>
+                                <li>Lớp 2- Ahmed Hassan- Phân tích dữ liệu Python- Điểm TB: 9.0</li>
+                                <li>Lớp 1- Sasha Volkov- Digital Marketing Strategy- Điểm TB: 8.8</li>
+                                <li>Lớp 2- Mei Lin- Phát triển ứng dụng React Native- Điểm TB: 8.7</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6 col-xl-6">
+                        <div class="bg-light rounded h-100 p-4">
+                            <h6 class="mb-4">Sinh viên nước ngoài có điểm thấp nhất</h6>
+                            <ol>
+                                <li>Lớp 3- Jean Dubois- Môn: Tiếng Anh giao tiếp- Điểm TB: 5.5</li>
+                                <li>Lớp 1- Priya Sharma- Môn: Toán ứng dụng- Điểm TB: 5.8</li>
+                                <li>Lớp 2- Maria Rodrigu- Môn: Kỹ năng thuyết trình- Điểm TB: 6.0</li>
+                                <li>Lớp 3- Carlos Silva- Môn: Microsoft Office- Điểm TB: 6.0</li>
+                                <li>Lớp 1- Lee Min-ho- Môn: Tiếng Hàn sơ cấp- Điểm TB: 6.5</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid pt-4 px-4">
+                <div class="row g-4">
+                    <div class="col-sm-12 col-md-6 col-xl-4">
+                        <div class="h-100 bg-light rounded p-4">
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h6 class="mb-0">Lịch</h6>
+                                <a href="">Hiển thị tất cả</a>
+                            </div>
+                            <div id="calender"></div>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-6 col-xl-4">
+                        <div class="h-100 bg-light rounded p-4">
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h6 class="mb-0">Danh sách việc cần làm</h6>
+                                <a href="">Hiển thị tất cả</a>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <input class="form-control bg-transparent" type="text" placeholder="nhập nhiệm vụ">
+                                <button type="button" class="btn btn-primary ms-2">Thêm vào</button>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>Nghiên cứu chủ đề khóa học mới.</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>Tạo nội dung mới dễ tiếp thu, dễ dàng áp dụng vào thực tế.</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox" checked>
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span><del>Tăng giá trị của các khóa học.</del></span>
+                                        <button class="btn btn-sm text-primary"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center border-bottom py-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>Thực hiện marketing và bán khóa học</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center pt-2">
+                                <input class="form-check-input m-0" type="checkbox">
+                                <div class="w-100 ms-3">
+                                    <div class="d-flex w-100 align-items-center justify-content-between">
+                                        <span>khắc phục những vấn đề phát sinh trong quá trình bán khóa học</span>
+                                        <button class="btn btn-sm"><i class="fa fa-times"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid pt-4 px-4">
+                <div class="bg-light rounded-top p-4">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 text-center text-sm-start">
+                            &copy; <a href="#">website bán khóa học online</a>, Mọi Quyền Được Bảo Lưu. 
+                        </div>
+                        <div class="col-12 col-sm-6 text-center text-sm-end">
+                            Thiết kế bởi<a href="https://htmlcodex.com"> LƯƠNG HỒNG THÁI</a>
+                        </br>
+                        Phân phối bởi <a class="border-bottom" href="https://themewagon.com" target="_blank"> NGUYỄN DANH HUY</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

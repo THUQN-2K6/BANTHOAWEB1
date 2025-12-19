@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Cơ sở quản trị khóa học kinh tế online</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/custom.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl position-relative bg-white d-flex p-0">
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Đang tải...</span>
+            </div>
+        </div>
+        <div class="sidebar pe-4 pb-3">
+            <nav class="navbar bg-light navbar-light">
+                <a href="index.html" class="navbar-brand mx-4 mb-3">
+                    <h3 class="text-primary"><i class="fa fa-hashtag me-2"></i>EduTHTA</h3>
+                </a>
+                <div class="d-flex align-items-center ms-4 mb-4">
+                    <div class="position-relative">
+                        <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                        <div class="bg-success rounded-circle border border-2 border-white position-absolute end-0 bottom-0 p-1"></div>
+                    </div>
+                    <div class="ms-3">
+                        <h6 class="mb-0">Nguyễn Danh Huy</h6>
+                        <span>Admin</span>
+                    </div>
+                </div>
+                <div class="navbar-nav w-100">
+                    <a href="index.html" class="nav-item nav-link"><i class="fa fa-tachometer-alt me-2"></i>Tổng quan</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="fa fa-laptop me-2"></i>Quản lý </a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a href="qltk.html" class="dropdown-item">Quản lý tài khoản </a>
+                            <a href="button.html" class="dropdown-item">Quản lý khóa học</a>
+                            <a href="typography.html" class="dropdown-item">Quản lý giáo viên</a>
+                            <a href="element.html" class="dropdown-item">Quản lý sinh viên </a>
+                        </div>
+                    </div>
+                    <a href="widget.html" class="nav-item nav-link"><i class="fa fa-th me-2"></i>Tiện ích</a>
+                    <a href="form.html" class="nav-item nav-link"><i class="fa fa-keyboard me-2"></i>Hình thức</a>
+                    <a href="table.html" class="nav-item nav-link active"><i class="fa fa-table me-2"></i>Nguồn chứng chỉ</a>
+                    <a href="chart.html" class="nav-item nav-link"><i class="fa fa-chart-bar me-2"></i>Biểu đồ</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"><i class="far fa-file-alt me-2"></i>Trang trống</a>
+                        <div class="dropdown-menu bg-transparent border-0">
+                            <a href="signin.html" class="dropdown-item">Đăng nhập</a>
+                            <a href="signup.html" class="dropdown-item">Đăng ký</a>
+                            <a href="404.html" class="dropdown-item">404 Lỗi</a>
+                            <a href="blank.html" class="dropdown-item">Trang trống</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="content">
+            <nav class="navbar navbar-expand bg-light navbar-light sticky-top px-4 py-0">
+                <a href="index.html" class="navbar-brand d-flex d-lg-none me-4">
+                    <h2 class="text-primary mb-0"><i class="fa fa-hashtag"></i></h2>
+                </a>
+                <a href="#" class="sidebar-toggler flex-shrink-0">
+                    <i class="fa fa-bars"></i>
+                </a>
+                <form class="d-none d-md-flex ms-4">
+                    <input class="form-control border-0" type="search" placeholder="Tìm kiếm ">
+                </form>
+                <div class="navbar-nav align-items-center ms-auto">
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <i class="fa fa-envelope me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex">Tin nhắn</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <div class="d-flex align-items-center">
+                                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                                    <div class="ms-2">
+                                        <h6 class="fw-normal mb-0">LƯƠNG HỒNG THÁI gửi tin nhắn cho bạn</h6>
+                                        <small>15 Phút trước</small>
+                                    </div>
+                                </div>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <div class="d-flex align-items-center">
+                                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                                    <div class="ms-2">
+                                        <h6 class="fw-normal mb-0">BÙI QUỐC AN gửi tin nhắn cho bạn</h6>
+                                        <small>15 Phút trước</small>
+                                    </div>
+                                </div>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <div class="d-flex align-items-center">
+                                    <img class="rounded-circle" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                                    <div class="ms-2">
+                                        <h6 class="fw-normal mb-0">JQUÁCH NGỌC THỤ gửi tin nhắn cho bạn</h6>
+                                        <small>15 Phút trước</small>
+                                    </div>
+                                </div>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">Hiển thị tất cả tin nhắn</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <i class="fa fa-bell me-lg-2"></i>
+                            <span class="d-none d-lg-inline-flex">thông báo</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="fw-normal mb-0">Đã cập nhật hồ sơ</h6>
+                                <small>15 phút trước</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="fw-normal mb-0">đã thêm người dùng mới</h6>
+                                <small>15 phút trước</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item">
+                                <h6 class="fw-normal mb-0">mật khẩu đã thay đổi</h6>
+                                <small>15 phút trước</small>
+                            </a>
+                            <hr class="dropdown-divider">
+                            <a href="#" class="dropdown-item text-center">xem tất cả thông báo</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            <img class="rounded-circle me-lg-2" src="img/user.jpg" alt="" style="width: 40px; height: 40px;">
+                            <span class="d-none d-lg-inline-flex">Nguyễn Danh Huy</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end bg-light border-0 rounded-0 rounded-bottom m-0">
+                            <a href="#" class="dropdown-item">hồ sơ của tôi</a>
+                            <a href="#" class="dropdown-item">cài đặt</a>
+                            <a href="signin.html" class="dropdown-item">đăng xuất</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <div class="container">
+                <div id="add-import-section">
+                    <div id="add" class="page">
+                        <h2>Thêm Giáo Viên</h2>
+                        <form id="add-teacher-form">
+                            <input type="text" name="id" placeholder="Mã Giáo Viên" required>
+                            <input type="text" name="name" placeholder="Họ và Tên" required>
+                            <input type="email" name="email" placeholder="Email" required>
+                            <input type="tel" name="phone" placeholder="Điện Thoại">
+                            <input type="date" name="birthday" placeholder="Ngày Sinh">
+                            <input type="text" name="address" placeholder="Địa Chỉ">
+                            <input type="text" name="level" placeholder="Trình Độ">
+                            <input type="number" name="experience" placeholder="Kinh Nghiệm">
+                            <input type="text" name="department" placeholder="Bộ Môn">
+                            <input type="text" name="position" placeholder="Chức Vụ">
+                            <select name="status">
+                                <option value="Đang công tác">Đang công tác</option>
+                                <option value="Nghỉ phép">Nghỉ phép</option>
+                                <option value="Đã nghỉ việc">Đã nghỉ việc</option>
+                            </select>
+                            <textarea name="note" placeholder="Ghi Chú"></textarea>
+                            <button type="submit">Thêm Giáo Viên</button>
+                        </form>
+                    </div>
+                    <div id="import" class="page">
+                        <h2>Nhập Dữ Liệu</h2>
+                        <input type="file" id="import-file">
+                        <button id="import-button">Nhập</button>
+                    </div>
+                </div>
+                <div id="list" class="page active">
+                    <h2>Danh Sách Giáo Viên</h2>
+                    <div class="toolbar">
+                        <input type="text" id="search-input" placeholder="Tìm kiếm...">
+                        <button id="sort-name-button">Sắp Xếp Tên</button>
+                        <button id="sort-department-button">Sắp Xếp Bộ Môn</button>
+                    </div>
+                    <body>
+                        <div class="container mt-5">
+                            <h2>Danh sách giáo viên nước ngoài</h2>
+                            <div class="table-responsive">
+                                <table class="table table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th>STT</th>
+                                            <th>Mã GV</th>
+                                            <th>Tên</th>
+                                            <th>Email</th>
+                                            <th>Số điện thoại</th>
+                                            <th>Ngày sinh</th>
+                                            <th>Địa chỉ</th>
+                                            <th>Trình độ</th>
+                                            <th>Kinh nghiệm</th>
+                                            <th>Bộ môn</th>
+                                            <th>Chức vụ</th>
+                                            <th>Trạng thái</th>
+                                            <th>Ghi chú</th>
+                                            <th>Hành động</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1<img src="img/user.jpg"></td>
+                                            <td>GV021</td>
+                                            <td>John Smith</td>
+                                            <td>johnsmith@email.com</td>
+                                            <td>+15551234567</td>
+                                            <td>1980-09-21</td>
+                                            <td>New York, USA</td>
+                                            <td>Ph.D.</td>
+                                            <td>15</td>
+                                            <td>Economics</td>
+                                            <td>Professor</td>
+                                            <td>Active</td>
+                                            <td>Specializes in macroeconomics.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="20">Sửa</button>
+                                                    <button class="delete-button" data-index="20">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>2<img src="img/user.jpg"></td>
+                                            <td>GV022</td>
+                                            <td>Emily White</td>
+                                            <td>emilywhite@email.com</td>
+                                            <td>+442079460958</td>
+                                            <td>1985-10-22</td>
+                                            <td>London, UK</td>
+                                            <td>M.A.</td>
+                                            <td>10</td>
+                                            <td>Finance</td>
+                                            <td>Lecturer</td>
+                                            <td>Active</td>
+                                            <td>Expert in financial modeling.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="21">Sửa</button>
+                                                    <button class="delete-button" data-index="21">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>3<img src="img/user.jpg"></td>
+                                            <td>GV023</td>
+                                            <td>David Lee</td>
+                                            <td>davidlee@email.com</td>
+                                            <td>+82234567890</td>
+                                            <td>1978-11-23</td>
+                                            <td>Seoul, South Korea</td>
+                                            <td>Ph.D.</td>
+                                            <td>17</td>
+                                            <td>International Trade</td>
+                                            <td>Professor</td>
+                                            <td>Active</td>
+                                            <td>Focuses on trade policy analysis.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="22">Sửa</button>
+                                                    <button class="delete-button" data-index="22">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>4<img src="img/user.jpg"></td>
+                                            <td>GV024</td>
+                                            <td>Maria Garcia</td>
+                                            <td>mariagarcia@email.com</td>
+                                            <td>+34912345678</td>
+                                            <td>1982-12-24</td>
+                                            <td>Madrid, Spain</td>
+                                            <td>M.Sc.</td>
+                                            <td>12</td>
+                                            <td>Marketing</td>
+                                            <td>Lecturer</td>
+                                            <td>Active</td>
+                                            <td>Specializes in digital marketing.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="23">Sửa</button>
+                                                    <button class="delete-button" data-index="23">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>5<img src="img/user.jpg"></td>
+                                            <td>GV025</td>
+                                            <td>Pierre Dubois</td>
+                                            <td>pierredubois@email.com</td>
+                                            <td>+33123456789</td>
+                                            <td>1975-01-25</td>
+                                            <td>Paris, France</td>
+                                            <td>Ph.D.</td>
+                                            <td>20</td>
+                                            <td>Mathematics</td>
+                                            <td>Professor</td>
+                                            <td>Active</td>
+                                            <td>Expert in algebraic geometry.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="24">Sửa</button>
+                                                    <button class="delete-button" data-index="24">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>6<img src="img/user.jpg"></td>
+                                            <td>GV026</td>
+                                            <td>Alessandra Rossi</td>
+                                            <td>alessandrarossi@email.com</td>
+                                            <td>+39061234567</td>
+                                            <td>1988-02-26</td>
+                                            <td>Rome, Italy</td>
+                                            <td>M.A.</td>
+                                            <td>8</td>
+                                            <td>History</td>
+                                            <td>Lecturer</td>
+                                            <td>Active</td>
+                                            <td>Specializes in Renaissance history.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="25">Sửa</button>
+                                                    <button class="delete-button" data-index="25">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>7<img src="img/user.jpg"></td>
+                                            <td>GV027</td>
+                                            <td>Kenji Tanaka</td>
+                                            <td>kenjitanaka@email.com</td>
+                                            <td>+81312345678</td>
+                                            <td>1979-03-27</td>
+                                            <td>Tokyo, Japan</td>
+                                            <td>Ph.D.</td>
+                                            <td>16</td>
+                                            <td>Physics</td>
+                                            <td>Professor</td>
+                                            <td>Active</td>
+                                            <td>Expert in quantum mechanics.</td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="26">Sửa</button>
+                                                    <button class="delete-button" data-index="26">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <nav aria-label="Page navigation for students">
+                                    <ul class="pagination mt-3">
+                                        <li class="page-item disabled">
+                                            <a class="page-link" href="#" aria-label="Previous">
+                                                <span aria-hidden="true">&laquo;</span>
+                                            </a>
+                                        </li>
+                                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                        <li class="page-item">
+                                            <a class="page-link" href="#" aria-label="Next">
+                                                <span aria-hidden="true">&raquo;</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                    
+                            <h2>Danh sách giáo viên trong nước</h2>
+                            <div class="table-responsive">
+                                <table class="table table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th>STT</th>
+                                            <th>Mã GV</th>
+                                            <th>Tên</th>
+                                            <th>Email</th>
+                                            <th>Số điện thoại</th>
+                                            <th>Ngày sinh</th>
+                                            <th>Địa chỉ</th>
+                                            <th>Trình độ</th>
+                                            <th>Kinh nghiệm</th>
+                                            <th>Bộ môn</th>
+                                            <th>Chức vụ</th>
+                                            <th>Trạng thái</th>
+                                            <th>Ghi chú</th>
+                                            <th>Hành động</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td>GV001</td>
+                                            <td>Nguyễn Văn A</td>
+                                            <td>nguyenvana@email.com</td>
+                                            <td>0901234567</td>
+                                            <td>1990-01-01</td>
+                                            <td>Hà Nội</td>
+                                            <td>Thạc sĩ</td>
+                                            <td>5</td>
+                                            <td>Toán</td>
+                                            <td>Giảng viên</td>
+                                            <td>Đang công tác</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="0">Sửa</button>
+                                                    <button class="delete-button" data-index="0">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>GV002</td>
+                                            <td>Trần Thị B</td>
+                                            <td>tranthib@email.com</td>
+                                            <td>0912345678</td>
+                                            <td>1992-02-02</td>
+                                            <td>TP.HCM</td>
+                                            <td>Cử nhân</td>
+                                            <td>3</td>
+                                            <td>Văn</td>
+                                            <td>Giáo viên</td>
+                                            <td>Đang công tác</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="1">Sửa</button>
+                                                    <button class="delete-button" data-index="1">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>GV003</td>
+                                            <td>Lê Văn C</td>
+                                            <td>levanc@email.com</td>
+                                            <td>0923456789</td>
+                                            <td>1985-03-03</td>
+                                            <td>Đà Nẵng</td>
+                                            <td>Tiến sĩ</td>
+                                            <td>10</td>
+                                            <td>Lý</td>
+                                            <td>Trưởng khoa</td>
+                                            <td>Đang công tác</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="2">Sửa</button>
+                                                    <button class="delete-button" data-index="2">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>GV004</td>
+                                            <td>Phạm Thị D</td>
+                                            <td>phamthid@email.com</td>
+                                            <td>0934567890</td>
+                                            <td>1995-04-04</td>
+                                            <td>Cần Thơ</td>
+                                            <td>Cử nhân</td>
+                                            <td>2</td>
+                                            <td>Hóa</td>
+                                            <td>Giáo viên</td>
+                                            <td>Nghỉ phép</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="3">Sửa</button>
+                                                    <button class="delete-button" data-index="3">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>GV005</td>
+                                            <td>Hoàng Văn E</td>
+                                            <td>hoangvane@email.com</td>
+                                            <td>0945678901</td>
+                                            <td>1988-05-05</td>
+                                            <td>Hải Phòng</td>
+                                            <td>Thạc sĩ</td>
+                                            <td>7</td>
+                                            <td>Sử</td>
+                                            <td>Giảng viên</td>
+                                            <td>Đang công tác</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="4">Sửa</button>
+                                                    <button class="delete-button" data-index="4">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>GV006</td>
+                                            <td>Trương Thị F</td>
+                                            <td>truongthif@email.com</td>
+                                            <td>0956789012</td>
+                                            <td>1991-06-06</td>
+                                            <td>Huế</td>
+                                            <td>Cử nhân</td>
+                                            <td>4</td>
+                                            <td>Địa</td>
+                                            <td>Giáo viên</td>
+                                            <td>Đang công tác</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="5">Sửa</button>
+                                                    <button class="delete-button" data-index="5">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>7</td>
+                                            <td>GV007</td>
+                                            <td>Vũ Đức G</td>
+                                            <td>vuducg@email.com</td>
+                                            <td>0967890123</td>
+                                            <td>1987-07-07</td>
+                                            <td>Nha Trang</td>
+                                            <td>Tiến sĩ</td>
+                                            <td>9</td>
+                                            <td>Anh</td>
+                                            <td>Trưởng bộ môn</td>
+                                            <td>Đang công tác</td>
+                                            <td></td>
+                                            <td>
+                                                <div class="action-buttons">
+                                                    <button class="edit-button" data-index="6">Sửa</button>
+                                                    <button class="delete-button" data-index="6">Xóa</button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <nav aria-label="Page navigation for students">
+                                    <ul class="pagination mt-3">
+                                        <li class="page-item disabled">
+                                            <a class="page-link" href="#" aria-label="Previous">
+                                                <span aria-hidden="true">&laquo;</span>
+                                            </a>
+                                        </li>
+                                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                        <li class="page-item">
+                                            <a class="page-link" href="#" aria-label="Next">
+                                                <span aria-hidden="true">&raquo;</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+            <div class="container-fluid pt-4 px-4">
+                <div class="bg-light rounded-top p-4">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 text-center text-sm-start">
+                            &copy; <a href="#">website bán khóa học online</a>, Mọi Quyền Được Bảo Lưu. 
+                        </div>
+                        <div class="col-12 col-sm-6 text-center text-sm-end">
+                            <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                            Thiết kế bởi<a href="https://htmlcodex.com"> LƯƠNG HỒNG THÁI</a>
+                        </br>
+                        Phân phối bởi <a class="border-bottom" href="https://themewagon.com" target="_blank"> NGUYỄN DANH HUY</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/chart/chart.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

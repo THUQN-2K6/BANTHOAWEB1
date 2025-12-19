@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đăng nhập hoặc đăng ký tài khoản - EduEcon">
+    <meta name="keywords" content="đăng nhập, đăng ký, tài khoản, educon">
+    <title>Đăng Nhập/Đăng Ký - EduTHTA</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Embedded CSS -->
+    <style>
+    :root {
+        --primary-color: #2c3e50;
+        --secondary-color: #3498db;
+        --accent-color: #e74c3c;
+        --text-color: #2c3e50;
+        --light-bg: #ecf0f1;
+    }
+
+    body {
+  font-family: 'Roboto', sans-serif;
+  color: var(--text-color);
+  line-height: 1.6;
+  background-color: var(--light-bg);
+  position: relative; /* Để pseudo-element có thể định vị chính xác */
+  z-index: 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0; /* Tương đương với top: 0; right: 0; bottom: 0; left: 0; */
+  background: url('https://hoanghamobile.com/tin-tuc/wp-content/uploads/2024/03/hinh-nen-desktop.jpg') center/cover no-repeat;
+  filter: blur(3px); /* Chỉ mờ nhẹ */
+  z-index: -1; /* Để lớp này nằm sau nội dung chính */
+}
+
+
+    .navbar {
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+    /* Auth Form Styles */
+    .auth-container {
+        min-height: calc(100vh - 200px);
+        display: flex;
+        align-items: center;
+        padding: 40px 0;
+    }
+    .auth-card {
+        background-image: url('https://suachualaptop24h.com/upload_images/images/2021/05/02/2561184c0d83292e2814a8db5dfe49e1.jpg');
+        background-size: cover;
+        border-radius: 15px;
+        box-shadow: 0 2px 25px rgba(0,0,0,0.1);
+        overflow: hidden;
+        position: relative;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        
+    }
+
+    .auth-header {
+        background: var(--primary-color);
+        padding: 20px;
+        text-align: center;
+        color: white;
+    }
+
+    .auth-tabs {
+        display: flex;
+        margin-bottom: 20px;
+    }
+
+    .auth-tab {
+        flex: 1;
+        text-align: center;
+        padding: 15px;
+        cursor: pointer;
+        background: #f8f9fa;
+        transition: all 0.3s ease;
+    }
+
+    .auth-tab.active {
+        background: white;
+        font-weight: bold;
+        color: var(--secondary-color);
+        border-bottom: 3px solid var(--secondary-color);
+    }
+
+    .auth-form {
+        padding: 20px;
+        color: white;
+    }
+
+    .form-control:focus {
+        border-color: var(--secondary-color);
+        box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+    }
+
+    .btn-auth {
+        background-color: var(--secondary-color);
+        color: white;
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+    }
+
+    .btn-auth:hover {
+        background-color: #2980b9;
+        transform: translateY(-2px);
+    }
+
+    .form-check-input:checked {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+    }
+
+    /* Password Toggle */
+    .password-toggle {
+        position: absolute;
+        right: 10px;
+        top: 72%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: #6c757d;
+    }
+
+    /* Animations */
+    .fade-in {
+        animation: fadeIn 0.5s ease-in forwards;
+    }
+
+    .link {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a.link:hover {
+  color: #f38c5c;
+}
+
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Footer */
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-graduation-cap"></i> EduTHTA
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home"></i> Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="courses.html"><i class="fas fa-book"></i> Khóa học</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html"><i class="fas fa-newspaper"></i> Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html"><i class="fas fa-question-circle"></i> FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope"></i> Liên hệ</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i> Thanh toán
+                            <span class="badge bg-danger cart-count">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="dangnhap.html"><i class="fas fa-sign-in-alt"></i> Đăng nhập</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../BAN THAO WED 1/quantri/dashmin/inde.html"><i class="fas fa-sign-in-alt"></i> Quản trị</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Auth Container -->
+    <div class="auth-container">
+        <div class="container">
+            <div class="auth-card fade-in">
+                <div class="auth-header">
+                    <h2><i class="fas fa-user-circle"></i> Tài Khoản</h2>
+                </div>
+                
+                <div class="auth-tabs">
+                    <div class="auth-tab active" data-form="login">Đăng Nhập</div>
+                    <div class="auth-tab" data-form="register">Đăng Ký</div>
+                </div>
+
+                <!-- Login Form -->
+                <div class="auth-form" id="loginForm">
+                    <form>
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3 position-relative">
+                            <label for="loginPassword" class="form-label">Mật khẩu</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                            <i class="fas fa-eye password-toggle" onclick="togglePassword('loginPassword', this)"></i>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Ghi nhớ đăng nhập</label>
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe" style="margin-left: 79px;"><a href="#" class="link">Quên mật khẩu</a></label>
+                        </div>
+                        <button type="submit" class="btn btn-auth">
+                            <i class="fas fa-sign-in-alt"></i> Đăng Nhập
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Register Form -->
+                <div class="auth-form" id="registerForm" style="display: none;">
+                    <form>
+                        <div class="mb-3">
+                            <label for="registerName" class="form-label">Họ và tên</label>
+                            <input type="text" class="form-control" id="registerName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="registerEmail" required>
+                        </div>
+                        <div class="mb-3 position-relative">
+                            <label for="registerPassword" class="form-label">Mật khẩu</label>
+                            <input type="password" class="form-control" id="registerPassword" required>
+                            <i class="fas fa-eye password-toggle" onclick="togglePassword('registerPassword', this)"></i>
+                        </div>
+                        <div class="mb-3 position-relative">
+                            <label for="confirmPassword" class="form-label">Xác nhận mật khẩu</label>
+                            <input type="password" class="form-control" id="confirmPassword" required>
+                            <i class="fas fa-eye password-toggle" onclick="togglePassword('confirmPassword', this)"></i>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+                            <label class="form-check-label" for="agreeTerms">
+                                Tôi đồng ý với <a href="#" class="link">điều khoản sử dụng</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-auth">
+                            <i class="fas fa-user-plus"></i> Đăng Ký
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Embedded JavaScript -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Tab switching
+        const tabs = document.querySelectorAll('.auth-tab');
+        const loginForm = document.getElementById('loginForm');
+        const registerForm = document.getElementById('registerForm');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Remove active class from all tabs
+                tabs.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                this.classList.add('active');
+                
+                // Show/hide forms
+                if (this.dataset.form === 'login') {
+                    loginForm.style.display = 'block';
+                    registerForm.style.display = 'none';
+                } else {
+                    loginForm.style.display = 'none';
+                    registerForm.style.display = 'block';
+                }
+            });
+        });
+
+        // Form submission handling
+        const forms = document.querySelectorAll('form');
+        forms.forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const formType = this.closest('.auth-form').id === 'loginForm' ? 'đăng nhập' : 'đăng ký';
+                alert(`Đã ${formType} thành công!`);
+            });
+        });
+
+        // Giỏ hàng
+        const cartCount = parseInt(localStorage.getItem('cartCount')) || 0;
+        document.querySelector('.cart-count').textContent = cartCount;
+    });
+
+    // Toggle password visibility
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+    </script>
+</body>
+</html>
